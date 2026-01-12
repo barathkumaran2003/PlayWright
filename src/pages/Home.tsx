@@ -1,0 +1,32 @@
+import React from "react";
+import Header from "../components/Header";
+import Hero from "../components/Hero";
+import AboutGreens from "../components/AboutGreens";
+import AboutPlaywright from "../components/AboutPlaywright";
+import Trainer from "../components/Trainer";
+import Syllabus from "../components/Syllabus";
+import LearningPath from "../components/LearningPath";
+import Tasks from "../components/Tasks";
+import Schedule from "../components/Schedule";
+import Contact from "../components/Contact";
+import Footer from "../components/Footer";
+import WhatsAppFloat from "../components/WhatsAppFloat";
+
+export default function Home() {
+  return (
+    <div className="min-h-screen">
+      <Header />
+      <Hero />
+      <AboutGreens />
+      <AboutPlaywright />
+      <Trainer />
+      <Syllabus />
+      <LearningPath />
+      <Tasks />
+      <Schedule />
+      <Contact />
+      <Footer />
+      <WhatsAppFloat />
+    </div>
+  );
+}
